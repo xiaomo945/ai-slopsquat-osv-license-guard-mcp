@@ -87,6 +87,7 @@ Upgrade team-wide Claude Code & multi-agent security guardrails ($49 Guardrail K
 - https://tryouraitools.com/kit/
 - **Free 1-Page AI Coding Rules & MCP Security Checklist (Gist)**: https://gist.github.com/xiaomo945/8247a784a282a3f4110a50edad7a7390
 - **Free 1-Page 2027 B2B Micro-SaaS Security & SOC 2 Readiness Checklist (Gist)**: https://gist.github.com/xiaomo945/011611efb55320887d0dc8bdb3c17bcc
+- **All 10 Free 2027 Compliance & Security Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
 
 ## Local Verification
 
