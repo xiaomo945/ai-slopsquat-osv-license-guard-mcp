@@ -4,22 +4,18 @@
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp).
 
-## Hosted Cloud MCP Gateway (Zero Local Setup)
+## Hosted Cloud MCP Gateway (20 Free Daily Calls, Zero Signup)
 
 Run `registry-existence-age-batch`, `osv-cve-query`, and `license-contamination-audit` over **Streamable-HTTP** on Cloudflare Workers without installing local binaries in CI/CD.
 
-- **Hosted MCP Endpoint**: `https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp`
+- **Hosted MCP Endpoint**: `https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp` (**20 free daily calls, no API key required**)
 - **Discovery & OpenAPI 3.1**: [`/`](https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/) | [`/openapi.json`](https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/openapi.json) | [`/.well-known/mcp.json`](https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/.well-known/mcp.json)
 
-### 10-Second Live Check (`curl`)
+### 10-Second Zero-Signup Live Test (`curl`)
 ```bash
-# 1. Inspect live Hosted MCP catalog & OpenAPI spec (no auth required)
-curl -sS "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/"
-
-# 2. Run a CI/CD package audit with your Bearer API key
+# Try immediately with 20 free daily calls (no API key required)
 curl -sS -X POST "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp" \
   -H "Content-Type: application/json" \
-  -H "Authorization: Bearer $HOSTED_MCP_API_KEY" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"registry-existence-age-batch","arguments":{"ecosystem":"npm","minPackageAgeDays":14,"packages":[{"name":"lodash","version":"4.17.21"},{"name":"ai-hallucinated-helper-404","version":"1.0.0"}]}}}'
 ```
 
@@ -28,18 +24,17 @@ curl -sS -X POST "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.w
 {
   "mcpServers": {
     "ai-slopsquat-osv-guard": {
-      "url": "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_HOSTED_MCP_API_KEY"
-      }
+      "url": "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp"
     }
   }
 }
 ```
+*(Omit `Authorization` for 20 free daily calls; once subscribed, add `"headers": {"Authorization": "Bearer YOUR_CREEM_LICENSE_KEY"}` for monthly team quotas.)*
 
 ### Local Free (MIT) vs Hosted Cloud Monthly Plans (Cancel Anytime)
-| Plan | Setup | Monthly Quota | Price | Subscribe |
+| Plan | Setup | Quota | Price | Subscribe |
 |---|---|---|---|---|
+| **Free Daily Trial** | Hosted Cloud URL (zero signup) | 20 calls / day | Free | Call `/mcp` without auth |
 | **Local Stdio (MIT)** | `node src/main.mjs --mcp-stdio` | Unlimited local runs | Free | Open-source MIT |
 | **Starter** | Hosted Cloud URL | 1,000 calls / mo | `$19/mo` | [Get Starter ($19/mo)](https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1) |
 | **Pro** | Hosted Cloud URL + CI/CD batch | 10,000 calls / mo | `$49/mo` | [Get Pro ($49/mo)](https://www.creem.io/product/prod_5URYAdZtLKAVcd9Dsu6i2e) |
