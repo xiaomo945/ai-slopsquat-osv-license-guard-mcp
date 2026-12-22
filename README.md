@@ -50,7 +50,7 @@ curl -sS -X POST "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.w
 Zero-Playwright **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for Claude Code, Cursor, Windsurf, and DevSecOps CI/CD pipelines. Blocks AI-hallucinated phantom packages (`404` / `ETARGET`), newly-registered slopsquatting poisoning lures, known `OSV.dev` CVEs, and commercial copyleft license contamination (`GPL-3.0`, `AGPL-3.0`, `SSPL-1.0`) using zero source-code uploads.
 
 - **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/ai-slopsquat-osv-license-guard-mcp](https://apify.com/flyinghippo/ai-slopsquat-osv-license-guard-mcp)
-- **Free Browser & Developer Hub**: [Compliance & Security Hub](https://tryouraitools.com/kit/)
+- **Free Browser & Developer Hub**: [Compliance & Security Hub](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=ai_slopsquat_osv_license_guard_mcp)
 - **Offline Pro Kits (One-Time License)**: [**Buy `BP1` All-Access B2B Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49 Gumroad)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit) · [Enterprise Agentic Ops & MCP Security Kit ($99 Gumroad)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
@@ -84,7 +84,7 @@ node src/main.mjs --mcp-stdio
 ## Team MCP Guardrails & Offline Developer Kits
 
 Upgrade team-wide Claude Code & multi-agent security guardrails ($49 Guardrail Kit / $99 Enterprise MCP Security Kit) at:
-- https://tryouraitools.com/kit/
+- https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=ai_slopsquat_osv_license_guard_mcp
 - **Free 1-Page AI Coding Rules & MCP Security Checklist (Gist)**: https://gist.github.com/xiaomo945/8247a784a282a3f4110a50edad7a7390
 - **Free 1-Page 2027 B2B Micro-SaaS Security & SOC 2 Readiness Checklist (Gist)**: https://gist.github.com/xiaomo945/011611efb55320887d0dc8bdb3c17bcc
 - **All 10 Free 2027 Compliance & Security Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
