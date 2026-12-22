@@ -4,6 +4,20 @@
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp).
 
+## 1-Line Zero-Config `npx` CLI Scan (Free Local + Pro CI/CD)
+
+Scan your repo's `package.json` and `requirements.txt` right in your terminal (zero source-code upload):
+
+```bash
+npx -y github:xiaomo945/ai-slopsquat-osv-license-guard-mcp scan .
+```
+
+Unlock CI/CD auto-blocking (`--ci-fail`), SARIF 2.1.0 GitHub Security export (`--sarif`), and custom team license policies (`--policy-block`) with your Creem Pro License Key:
+
+```bash
+npx -y github:xiaomo945/ai-slopsquat-osv-license-guard-mcp scan . --license-key=$CREEM_LICENSE_KEY --ci-fail --sarif=guard.sarif.json
+```
+
 ## Hosted Cloud MCP Gateway (20 Free Daily Calls, Zero Signup)
 
 Run `registry-existence-age-batch`, `osv-cve-query`, and `license-contamination-audit` over **Streamable-HTTP** on Cloudflare Workers without installing local binaries in CI/CD.
