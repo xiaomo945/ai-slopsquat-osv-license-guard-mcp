@@ -1,5 +1,11 @@
 # AI Slopsquatting, Phantom Package, OSV CVE & License Guard (`flyinghippo/ai-slopsquat-osv-license-guard-mcp`)
 
+<!-- TOP_CHECKOUT_BAR_V1 -->
+> **Try Live in 3 Seconds (Zero Login Edge API):** `curl -sS https://einvoice-api.tryouraitools.com/health` | [Compliance & AI Guardrail Vaults](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=ai-slopsquat-osv-license-guard-mcp)
+> **1-Click Pro Upgrades (Instant Creem Checkout):** [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**$29 AI Coding & MCP Security Kit (DK2)**](https://www.creem.io/product/prod_5or1U6xB7Pn5ALv1tTRQFR?discount_code=EARLY2027) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
+<!-- /TOP_CHECKOUT_BAR_V1 -->
+
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp)
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp](https://glama.ai/mcp/servers/xiaomo945/ai-slopsquat-osv-license-guard-mcp).
