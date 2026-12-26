@@ -40,7 +40,7 @@ test('slopsquat-guard CLI scans local package.json, prints high-risk findings, a
   const sarifPath = path.join(tmpDir, 'out.sarif.json');
   const proLines = [];
   const proFetch = async (url, init) => {
-    if (String(url).includes('ai-slopsquat-osv-license-guard-mcp-gateway')) {
+    if (String(url).includes('slopsquat-api.tryouraitools.com')) {
       assert.equal(init.headers.authorization, 'Bearer CREEM-PRO-TEST-KEY');
       return new Response(JSON.stringify({ jsonrpc: '2.0', id: 1, result: { tools: [] } }), {
         status: 200,
