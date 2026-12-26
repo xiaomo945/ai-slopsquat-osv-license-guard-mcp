@@ -21,6 +21,11 @@
       "eventTitle": "SPDX Copyleft License Contamination Audit",
       "eventDescription": "Audits package SPDX licenses against blocked commercial-contamination licenses (GPL, AGPL, SSPL).",
       "eventPriceUsd": 0.003
+    },
+    "sarif-export": {
+      "eventTitle": "GitHub Advanced Security SARIF 2.1.0 + SHA-256 PR Audit Stamp",
+      "eventDescription": "Generates SARIF 2.1.0 report, remediation Markdown summary, and 64-char SHA-256 PR audit stamp ready for CI/CD.",
+      "eventPriceUsd": 0.05
     }
   }
 }
