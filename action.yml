@@ -45,6 +45,6 @@ runs:
         echo "------------------------------------------------------------------"
         echo "Hosted CI Quotas & Team SARIF Unlock (Starter $19/mo | Pro $49/mo | Team $149/mo, Cancel Anytime):"
         echo "  Subscribe : https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1"
-        echo "  Instant Key Claim : https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/claim"
+        echo "  Instant Key Claim : https://slopsquat-api.tryouraitools.com/claim"
         echo "------------------------------------------------------------------"
         exit $EXIT_CODE

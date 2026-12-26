@@ -30,13 +30,13 @@ npx -y github:xiaomo945/ai-slopsquat-osv-license-guard-mcp scan . --license-key=
 
 Run `registry-existence-age-batch`, `osv-cve-query`, and `license-contamination-audit` over **Streamable-HTTP** on Cloudflare Workers without installing local binaries in CI/CD.
 
-- **Hosted MCP Endpoint**: `https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp` (**20 free daily calls, no API key required**)
-- **Discovery & OpenAPI 3.1**: [`/`](https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/) | [`/openapi.json`](https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/openapi.json) | [`/.well-known/mcp.json`](https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/.well-known/mcp.json)
+- **Hosted MCP Endpoint**: `https://slopsquat-api.tryouraitools.com/mcp` (**20 free daily calls, no API key required**)
+- **Discovery & OpenAPI 3.1**: [`/`](https://slopsquat-api.tryouraitools.com/) | [`/openapi.json`](https://slopsquat-api.tryouraitools.com/openapi.json) | [`/.well-known/mcp.json`](https://slopsquat-api.tryouraitools.com/.well-known/mcp.json)
 
 ### 10-Second Zero-Signup Live Test (`curl`)
 ```bash
 # Try immediately with 20 free daily calls (no API key required)
-curl -sS -X POST "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp" \
+curl -sS -X POST "https://slopsquat-api.tryouraitools.com/mcp" \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"registry-existence-age-batch","arguments":{"ecosystem":"npm","minPackageAgeDays":14,"packages":[{"name":"lodash","version":"4.17.21"},{"name":"ai-hallucinated-helper-404","version":"1.0.0"}]}}}'
 ```
@@ -46,7 +46,7 @@ curl -sS -X POST "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.w
 {
   "mcpServers": {
     "ai-slopsquat-osv-guard": {
-      "url": "https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp"
+      "url": "https://slopsquat-api.tryouraitools.com/mcp"
     }
   }
 }

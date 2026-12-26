@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { executeGuardAudit } from '../src/guardOrchestrator.mjs';
 
 export const GATEWAY_VERIFY_URL =
-  'https://ai-slopsquat-osv-license-guard-mcp-gateway.f76560453.workers.dev/mcp';
+  'https://slopsquat-api.tryouraitools.com/mcp';
 export const PRO_CHECKOUT_URL =
   'https://www.creem.io/product/prod_5URYAdZtLKAVcd9Dsu6i2e';
 
