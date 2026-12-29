@@ -111,3 +111,7 @@ Upgrade team-wide Claude Code & multi-agent security guardrails ($49 Guardrail K
 ```bash
 npm test
 ```
+
+### Empirical Research: 2027 npm AI Agent SDK Supply-Chain Audit (3.51B Downloads/Mo)
+- **Full Empirical Report**: [2027 npm AI Agent SDK Supply-Chain & SLSA Provenance Audit](https://tryouraitools.com/research/npm-ai-agent-sdk-supply-chain-audit-2027/) (516.6M monthly downloads lack SLSA provenance; single-maintainer packages show 3.4x lower provenance coverage and 4.6x heavier unpacked bundles at 21.55 MB)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/9ef277b71ddb06c0542d033e2291d791)
