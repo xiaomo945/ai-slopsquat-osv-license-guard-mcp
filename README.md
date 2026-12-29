@@ -118,3 +118,7 @@ npm test
 
 ### Empirical Research: 2027 Python PyPI AI/LLM SDK PEP 740 Provenance Audit (#38)
 - **Full Empirical Report**: [2027 PyPI AI/LLM SDK PEP 740 Provenance & Dependency Pinning Audit](https://tryouraitools.com/research/python-pypi-ai-llm-sdk-pep740-provenance-audit-2027/) (Only 30.8% of top PyPI AI SDKs publish PEP 740 attestations vs 78.3% SLSA on npm, a 2.5x supply-chain gap, while 44.2% ship unpinned dependencies)
+
+### Empirical Research: 2027 Open VSX AI Coding & MCP Extension Supply-Chain Audit (#46)
+- **Full Empirical Report**: [2027 Open VSX AI Coding & MCP Extension OIDC Provenance Audit](https://tryouraitools.com/research/openvsx-ai-coding-mcp-extension-supply-chain-audit-2027/) (Audit of top 120 Open VSX AI coding and MCP extensions representing 167.62M installs: 95.0% / 114 of 120 covering 88.55M installs lack OIDC Trusted Publishing provenance, 10.0% sit in unverified namespaces, and average .vsix size reaches 36.52 MB)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/1836462e3f6bc7593882e064957051f3)
